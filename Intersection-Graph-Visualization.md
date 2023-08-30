@@ -1,5 +1,15 @@
 # Understanding the dot format visualized intersection graph
 
+To understand nodes in the intersection graph:
+ - start ($q_{0}$) and accept nodes ($q_{a}$) are shown in green
+ - explicit-explicit nodes in blue
+ - explicit-implicit (or implicit-explicit) nodes in orange
+ - implicit-implicit nodes in red
+
+Each node has a node id value and a pair of values that show where the node exists within $N_{1}$ and $N_{2}$
+
+# Details
+
 The intersection graph has $N_{1}$ by $N_{2}$ vertices.  
 However, for the sake of practicality to account for the extra start (or end node) at the end of the compacted NFAs
 we in fact have $N_{1}+1$ by $N_{2}+1$ vertices. 
@@ -31,20 +41,15 @@ this carries on until the explicit node whose id is the value of $N$
 
 In Figure 1 set $1$, as far as the compacted NFA is concerned a match starting at $l$ is the same as a match starting at position $l'$
 
-To understand nodes in the intersection graph:
- - start ($q_{0}$) and accept nodes ($q_{a}$) are shown in green
- - explicit-explicit nodes in blue
- - explicit-implicit (or implicit-explicit) nodes in orange
- - implicit-implicit nodes in red
 
 ## Example
 
 ![image](https://github.com/urbanslug/junctions/assets/4144645/1642d78a-579e-4374-bf3f-b74142ed4580)
 
-*Figure 2: .*
+*Figure 2: A pair of ED-strings* $T_{1}$ *and* $T_{2}$.
 
 ![image](https://github.com/urbanslug/junctions/assets/4144645/4f4d020d-cd12-4c03-b0bf-b6d16c013de6)
 
-*Figure 3: .*
+*Figure 3: A visualization of the intersection graph of the ED-strings in Figure 2 above*
 
 
