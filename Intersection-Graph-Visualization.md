@@ -1,0 +1,50 @@
+# Understanding the dot format visualized intersection graph
+
+The intersection graph has $N_{1}$ by $N_{2}$ vertices.  
+However, for the sake of practicality to account for the extra start (or end node) at the end of the compacted NFAs
+we in fact have $N_{1}+1$ by $N_{2}+1$ vertices. 
+Moreover, epsilons are counted as characters in $N$ which allows us to know whether an edge/match was made 
+with an actual string on an epsilon string.
+
+Characters in each ED-string can be uniquely identified as either $l \in [0, N_{1})$ or $k \in [0, N_{2})$.
+Therefore, each node in the intersection graph is assigned an id (or index) between $[0, N_{1}+1 \cdot N_{2}+1]$ 
+computed by $(l * (N_{2} + 1)) + k$.  
+
+Ideally, 
+assume we have two sets in each ED-string where each set has the same single string of length $s$ 
+that therefore matches the other, we have a match starting at a character $l \in [0, N_{1}]$  and $k \in [0, N_{2}]$ of length $s$.
+The index of the start node would be $(l * (N_{2} + 1)) + k$ and the index of the stop node would be $((l+s) * (N_{2} + 1)) + (k+s)$.
+
+In the more likely case, where a set has multiple strings,
+if a **match start** is explicit then 
+the start node in the intersection graph will be
+ the left explicit node bordering the set shown in black in the figure 1 below. From this, it follows that if a **match end** is explicit the stop node is going to be associated with the right explicit node bordering the set.
+
+In the simplest case: if a match start (or stop) is implicit then $l$ is the index of the character in the ED-string.
+
+In the compacted NFA we (conceptually) give each explicit node an id value of the first character in $N$ of the set to the right of it
+this carries on until the explicit node whose id is the value of $N$
+
+![image](https://github.com/urbanslug/junctions/assets/4144645/9d8af84c-1c8e-4fde-b6fe-cf7422aa37aa)
+
+*Figure 1: A compacted NFA.*
+
+In Figure 1 set $1$, as far as the compacted NFA is concerned a match starting at $l$ is the same as a match starting at position $l'$
+
+To understand nodes in the intersection graph:
+ - start ($q_{0}$) and accept nodes ($q_{a}$) are shown in green
+ - explicit-explicit nodes in blue
+ - explicit-implicit (or implicit-explicit) nodes in orange
+ - implicit-implicit nodes in red
+
+## Example
+
+![image](https://github.com/urbanslug/junctions/assets/4144645/1642d78a-579e-4374-bf3f-b74142ed4580)
+
+*Figure 2: .*
+
+![image](https://github.com/urbanslug/junctions/assets/4144645/4f4d020d-cd12-4c03-b0bf-b6d16c013de6)
+
+*Figure 3: .*
+
+
