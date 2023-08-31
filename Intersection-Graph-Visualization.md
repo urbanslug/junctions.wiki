@@ -33,7 +33,7 @@ the start node in the intersection graph will be
 In the simplest case: if a match start (or stop) is implicit then $l$ is the index of the character in the ED-string.
 
 In the compacted NFA we (conceptually) give each explicit node an id value of the first character in $N$ of the set to the right of it
-this carries on until the explicit node whose id is the value of $N$
+this carries on until the explicit node whose id is the value of $N+1$
 
 ![image](https://github.com/urbanslug/junctions/assets/4144645/d346a719-e2a5-425f-a221-3fa2908842ea)
 
