@@ -44,7 +44,8 @@ In Figure 1 set $1$, as far as the compacted NFA is concerned a match starting a
 
 ## Example
 
-![image](https://github.com/urbanslug/junctions/assets/4144645/289757fc-c722-4550-b863-39aff527dbc8)
+![image](https://github.com/urbanslug/junctions/assets/4144645/47d6c401-51dd-4e83-a393-4e16f03661b5)
+
 
 
 *Figure 2: A pair of ED-strings* $T_{1}$ *and* $T_{2}$.
