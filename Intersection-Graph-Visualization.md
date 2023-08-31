@@ -49,7 +49,8 @@ In Figure 1 set $1$, as far as the compacted NFA is concerned a match starting a
 
 *Figure 2: A pair of ED-strings* $T_{1}$ *and* $T_{2}$.
 
-![image](https://github.com/urbanslug/junctions/assets/4144645/4f4d020d-cd12-4c03-b0bf-b6d16c013de6)
+![image](https://github.com/urbanslug/junctions/assets/4144645/7460db95-a1f4-4dc9-a9a3-eb65c195050d)
+
 
 *Figure 3: A visualization of the intersection graph of the ED-strings in Figure 2 above*
 
