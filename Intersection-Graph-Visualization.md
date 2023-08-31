@@ -35,7 +35,7 @@ In the simplest case: if a match start (or stop) is implicit then $l$ is the ind
 In the compacted NFA we (conceptually) give each explicit node an id value of the first character in $N$ of the set to the right of it
 this carries on until the explicit node whose id is the value of $N+1$
 
-![image](https://github.com/urbanslug/junctions/assets/4144645/d346a719-e2a5-425f-a221-3fa2908842ea)
+![image](https://github.com/urbanslug/junctions/assets/4144645/1931aa10-42e5-4555-895e-2409b2d08af1)
 
 *Figure 1: A compacted NFA.*
 
