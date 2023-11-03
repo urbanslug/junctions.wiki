@@ -1,3 +1,33 @@
+# Generating visualizations
+
+For maller graphs it is possible and may be helpful to output the intersection graph in dot format using the `-g` or `--dot` option and generate visualizations using [graphviz](https://graphviz.org/)
+
+For example:
+
+```
+junctions graph -g test_data/extra/x.eds test_data/extra/y.eds > x.dot
+```
+
+This can later be visualized using  `dot -Tsvg -o x.svg x.dot` or
+`dot -Tpng -o x.png x.dot`
+
+It can also be done in one step by piping the output directly to graphviz
+
+```
+junctions graph -g -- test_data/extra/x.eds test_data/extra/y.eds | dot -Tpng -o x.png 
+```
+
+
+For larger graphs you may want to visualize them in
+[bandage](https://github.com/rrwick/Bandage/) so there's a
+`dot` to `gfa` converter script which lets one open the `gfa` graph in
+[bandage](https://github.com/rrwick/Bandage/)
+
+```
+cat x.dot | ./scripts/dot2gfa > x.gfa
+```
+
+
 # Understanding the dot format visualized intersection graph
 
 To understand nodes in the intersection graph:
