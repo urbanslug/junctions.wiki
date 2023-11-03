@@ -1,7 +1,7 @@
 ## ED String Comparison Tasks
-These only work with the command `graph`, that is `junctions graph`
+More complex comparison tasks beyond checking for the existence of intersection only work with the `graph` subcommand, that is, `junctions graph`.
 
-Constructs an intersection graph between two compacted NFAs allowing us to carry out largely 3 tasks
+Constructs an intersection graph between two compacted NFAs allowing us to carry out largely 3 tasks:
   - compute the longest (or shortest) witness given there is a non empty intersection
   - Get the number of unique strings in the language of `T₁` and `T₂`, also assumes a non empty intersection
   - agnostic to there being an non-empty intersection we can compute the matching statistics
